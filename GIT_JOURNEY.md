@@ -2,8 +2,8 @@
 
 ## Student Information
 - Name: Shankar S
-- Student ID: STU4204
-- Repository: https://github.com/Shankars57/git-solved-STU4204
+- Student ID: 22MH1A4204
+- Repository: https://github.com/Shankars57/git-solved-22MH1A4204
 - Date Started: [DATE]
 - Date Completed: [DATE]
 
